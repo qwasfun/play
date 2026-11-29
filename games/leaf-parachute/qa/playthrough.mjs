@@ -9,7 +9,7 @@ async function resumeIfNeeded(page) {
   if (await resume.isVisible()) await resume.click();
 }
 
-export async function play({ page, mobile, seed }) {
+export async function play({ page, mobile }) {
   const canvas = page.locator('#game-canvas');
   for (const [width, height] of [
     [375, 812],
@@ -50,7 +50,14 @@ export async function play({ page, mobile, seed }) {
   await page.locator('[data-action="resume"]').click();
 
   await page.locator('#restart').click();
+  const restarted = page.waitForResponse(
+    (response) =>
+      response.url().includes('/v1/runs') &&
+      response.request().method() === 'POST' &&
+      response.ok(),
+  );
   await page.locator('[data-action="again"]').click();
+  const restartSeed = (await (await restarted).json()).run.seed;
   await page.locator('#pause:enabled').waitFor();
   await resumeIfNeeded(page);
 
@@ -75,7 +82,8 @@ export async function play({ page, mobile, seed }) {
     await page.clock.runFor(1750);
   }
 
-  const firstRoute = generateCourse(seed)[0];
+  const restartCourse = generateCourse(restartSeed);
+  const firstRoute = restartCourse[0];
   if (mobile) await pointAt(firstRoute.gates[0]);
   else {
     await canvas.focus();
@@ -100,7 +108,7 @@ export async function play({ page, mobile, seed }) {
     '键盘、鼠标或触屏未能完成一次叶伞落台',
   );
 
-  for (const route of generateCourse(seed).slice(1)) {
+  for (const route of restartCourse.slice(1)) {
     await pointerDescent(route);
   }
   await cdp?.detach();
