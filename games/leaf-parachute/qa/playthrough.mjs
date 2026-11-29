@@ -49,6 +49,11 @@ export async function play({ page, mobile, seed }) {
   ensure((await page.locator('#live-time').innerText()) === time, '暂停时不应推进叶伞计时');
   await page.locator('[data-action="resume"]').click();
 
+  await page.locator('#restart').click();
+  await page.locator('[data-action="again"]').click();
+  await page.locator('#pause:enabled').waitFor();
+  await resumeIfNeeded(page);
+
   const cdp = mobile ? await page.context().newCDPSession(page) : null;
   async function pointAt(x) {
     await canvas.scrollIntoViewIfNeeded();
@@ -95,12 +100,7 @@ export async function play({ page, mobile, seed }) {
     '键盘、鼠标或触屏未能完成一次叶伞落台',
   );
 
-  await page.locator('#restart').click();
-  await page.locator('[data-action="again"]').click();
-  await page.locator('#pause:enabled').waitFor();
-  await resumeIfNeeded(page);
-
-  for (const route of generateCourse(seed)) {
+  for (const route of generateCourse(seed).slice(1)) {
     await pointerDescent(route);
   }
   await cdp?.detach();
