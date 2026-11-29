@@ -3,6 +3,9 @@ import { generateCourse, LEAF_PARACHUTE } from '../src/index.js';
 const ensure = (condition, message) => {
   if (!condition) throw Error(message);
 };
+const FIRST_GATE_MS = 1100;
+const SECOND_GATE_MS = 1000;
+const LANDING_AND_REST_MS = 1600;
 
 async function resumeIfNeeded(page) {
   const resume = page.locator('[data-action="resume"]');
@@ -75,11 +78,11 @@ export async function play({ page, mobile }) {
 
   async function pointerDescent(route) {
     await pointAt(route.gates[0]);
-    await page.clock.runFor(950);
+    await page.clock.runFor(FIRST_GATE_MS);
     await pointAt(route.gates[1]);
-    await page.clock.runFor(1050);
+    await page.clock.runFor(SECOND_GATE_MS);
     await pointAt(route.landing);
-    await page.clock.runFor(1750);
+    await page.clock.runFor(LANDING_AND_REST_MS);
   }
 
   const restartCourse = generateCourse(restartSeed);
@@ -98,11 +101,11 @@ export async function play({ page, mobile }) {
       '键盘方向键未能横移叶伞',
     );
   }
-  await page.clock.runFor(950);
+  await page.clock.runFor(FIRST_GATE_MS);
   await pointAt(firstRoute.gates[1]);
-  await page.clock.runFor(1050);
+  await page.clock.runFor(SECOND_GATE_MS);
   await pointAt(firstRoute.landing);
-  await page.clock.runFor(1750);
+  await page.clock.runFor(LANDING_AND_REST_MS);
   ensure(
     (await page.locator('#live-score').innerText()) === '200',
     '键盘、鼠标或触屏未能完成一次叶伞落台',
