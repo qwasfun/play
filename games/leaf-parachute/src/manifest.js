@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'leaf-parachute',
+  title: '叶伞轻降',
+  english: 'LEAF PARACHUTE',
+  category: '落点操控',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '轻降进度',
+  targetText: '六次稳稳落花台',
+  icon: '⌄',
+  description: '撑着一枚小叶伞缓缓下降，穿过两层花篱的缺口，再稳稳落到花台。',
+  controls: '点击或拖动横移 / 方向键或 A/D 微调',
+  limit: 70,
+  cta: '撑开叶伞',
+  rules: [
+    '每局有六次下降；叶伞会依次经过两层花篱，再抵达最下方的花台。',
+    '触屏或鼠标点击、拖动即可移动到对应横向位置；键盘用左右键或 A/D 每次微调一小步。',
+    '穿过两层缺口并落到花台得 200 分；碰到花篱会结束本次下降，六次全中得 1200 分。',
+  ],
+};

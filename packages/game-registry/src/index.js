@@ -1,3 +1,5 @@
+import { manifest as leafParachute } from '@playground/game-leaf-parachute/manifest';
+import { rules as leafParachuteRules } from '@playground/game-leaf-parachute/rules';
 import { manifest as gardenPlots } from '@playground/game-garden-plots/manifest';
 import { rules as gardenPlotsRules } from '@playground/game-garden-plots/rules';
 import { manifest as acornGlide } from '@playground/game-acorn-glide/manifest';
@@ -176,12 +178,14 @@ export const games = [
   camelliaNim,
   acornGlide,
   gardenPlots,
+  leafParachute,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'leaf-parachute': leafParachuteRules,
   'garden-plots': gardenPlotsRules,
   'acorn-glide': acornGlideRules,
   'camellia-nim': camelliaNimRules,
