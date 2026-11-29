@@ -70,10 +70,29 @@ export async function play({ page, mobile, seed }) {
     await page.clock.runFor(1750);
   }
 
-  await pointerDescent(generateCourse(seed)[0]);
+  const firstRoute = generateCourse(seed)[0];
+  if (mobile) await pointAt(firstRoute.gates[0]);
+  else {
+    await canvas.focus();
+    for (
+      let step = 0;
+      step < Math.abs(firstRoute.gates[0] - LEAF_PARACHUTE.startX) / LEAF_PARACHUTE.moveStep;
+      step++
+    )
+      await canvas.press(firstRoute.gates[0] < LEAF_PARACHUTE.startX ? 'ArrowLeft' : 'ArrowRight');
+    ensure(
+      (await page.locator('#game-hint').innerText()).includes('第一层花篱缺口'),
+      '键盘方向键未能横移叶伞',
+    );
+  }
+  await page.clock.runFor(950);
+  await pointAt(firstRoute.gates[1]);
+  await page.clock.runFor(1050);
+  await pointAt(firstRoute.landing);
+  await page.clock.runFor(1750);
   ensure(
     (await page.locator('#live-score').innerText()) === '200',
-    '鼠标或触屏未能完成一次叶伞落台',
+    '键盘、鼠标或触屏未能完成一次叶伞落台',
   );
 
   await page.locator('#restart').click();
@@ -81,25 +100,8 @@ export async function play({ page, mobile, seed }) {
   await page.locator('#pause:enabled').waitFor();
   await resumeIfNeeded(page);
 
-  let x = LEAF_PARACHUTE.startX;
-  async function keyboardTo(target) {
-    await canvas.focus();
-    for (let step = 0; step < Math.abs(target - x) / LEAF_PARACHUTE.moveStep; step++)
-      await page.keyboard.press(target < x ? 'ArrowLeft' : 'ArrowRight');
-    x = target;
-  }
-
   for (const route of generateCourse(seed)) {
-    x = LEAF_PARACHUTE.startX;
-    if (mobile) await pointAt(route.gates[0]);
-    else await keyboardTo(route.gates[0]);
-    await page.clock.runFor(950);
-    if (mobile) await pointAt(route.gates[1]);
-    else await keyboardTo(route.gates[1]);
-    await page.clock.runFor(1050);
-    if (mobile) await pointAt(route.landing);
-    else await keyboardTo(route.landing);
-    await page.clock.runFor(1750);
+    await pointerDescent(route);
   }
   await cdp?.detach();
   await page.locator('.result-card').waitFor();
