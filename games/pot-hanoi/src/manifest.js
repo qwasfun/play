@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'pot-hanoi',
+  title: '花盆搬家',
+  english: 'POT PARADE',
+  category: '叠序规划',
+  tag: '动脑',
+  duration: '约 2–3 分钟',
+  extraLabel: '整理进度',
+  targetText: '整理三座花园',
+  icon: '♜',
+  description: '在三座花架间一次搬一只花盆，守住大小次序，把整叠花盆送到亮着花环的目标架。',
+  controls: '点两座花架搬盆 / 方向键选择 / 空格确认 / Z 撤销',
+  limit: 150,
+  cta: '开始搬盆',
+  undo: true,
+  rules: [
+    '每局整理三座小花园；每轮要把整叠花盆从起点搬到亮着花环的目标架。',
+    '一次只能搬动最上方的一只花盆；大花盆不能放在小花盆上。',
+    '触屏或鼠标先点来源花架再点目标花架；键盘用方向键选择，空格或回车确认，Z 撤销。',
+  ],
+};

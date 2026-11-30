@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'pot-hanoi': () => import('@playground/game-pot-hanoi'),
   'leaf-parachute': () => import('@playground/game-leaf-parachute'),
   'garden-plots': () => import('@playground/game-garden-plots'),
   'acorn-glide': () => import('@playground/game-acorn-glide'),
