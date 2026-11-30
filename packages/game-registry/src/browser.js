@@ -1,3 +1,4 @@
+import { art as potHanoiArt } from '@playground/game-pot-hanoi/art';
 import { art as leafParachuteArt } from '@playground/game-leaf-parachute/art';
 import { art as gardenPlotsArt } from '@playground/game-garden-plots/art';
 import { art as acornGlideArt } from '@playground/game-acorn-glide/art';
@@ -59,6 +60,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'pot-hanoi': potHanoiArt,
   'leaf-parachute': leafParachuteArt,
   'garden-plots': gardenPlotsArt,
   'acorn-glide': acornGlideArt,
