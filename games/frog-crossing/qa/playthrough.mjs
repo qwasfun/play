@@ -9,7 +9,7 @@ async function resumeIfNeeded(page) {
   if (await resume.isVisible()) await resume.click();
 }
 
-export async function play({ page, mobile }) {
+export async function play({ page, mobile, point }) {
   const canvas = page.locator('#game-canvas');
   for (const [width, height] of [
     [375, 812],
@@ -61,19 +61,8 @@ export async function play({ page, mobile }) {
   await page.locator('#pause:enabled').waitFor();
   await resumeIfNeeded(page);
 
-  const cdp = mobile ? await page.context().newCDPSession(page) : null;
   async function tapControl(x) {
-    await canvas.scrollIntoViewIfNeeded();
-    const box = await canvas.boundingBox();
-    ensure(box, '无法定位小蛙画布');
-    const target = {
-      x: box.x + (x * box.width) / 600,
-      y: box.y + (FROG_CROSSING.controlY * box.height) / 480,
-    };
-    if (mobile) {
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [target] });
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
-    } else await page.mouse.click(target.x, target.y);
+    await point(x, FROG_CROSSING.controlY);
   }
 
   if (mobile) {
@@ -116,11 +105,13 @@ export async function play({ page, mobile }) {
       await tapControl(258);
       await page.clock.runFor(150);
     }
-    if (crossing === 0)
-      ensure((await page.locator('#live-score').innerText()) === '400', '未完成第一次荷叶渡溪');
+    if (crossing === 0) {
+      const firstScore = Number(await page.locator('#live-score').innerText());
+      const hint = await page.locator('#game-hint').innerText();
+      ensure(firstScore === 400, `未完成第一次荷叶渡溪：${firstScore} 分，${hint}`);
+    }
     if (crossing < FROG_CROSSING.crossings - 1) await page.clock.runFor(700);
   }
-  await cdp?.detach();
   await page.locator('.result-card').waitFor();
   ensure(
     (await page.locator('.result-card h2').innerText()).includes('完成'),
