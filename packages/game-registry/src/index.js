@@ -1,3 +1,5 @@
+import { manifest as frogCrossing } from '@playground/game-frog-crossing/manifest';
+import { rules as frogCrossingRules } from '@playground/game-frog-crossing/rules';
 import { manifest as potHanoi } from '@playground/game-pot-hanoi/manifest';
 import { rules as potHanoiRules } from '@playground/game-pot-hanoi/rules';
 import { manifest as leafParachute } from '@playground/game-leaf-parachute/manifest';
@@ -182,12 +184,14 @@ export const games = [
   gardenPlots,
   leafParachute,
   potHanoi,
+  frogCrossing,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'frog-crossing': frogCrossingRules,
   'pot-hanoi': potHanoiRules,
   'leaf-parachute': leafParachuteRules,
   'garden-plots': gardenPlotsRules,

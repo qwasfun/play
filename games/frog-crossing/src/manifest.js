@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'frog-crossing',
+  title: '小蛙渡溪',
+  english: 'POND HOP',
+  category: '荷叶跳渡',
+  tag: '动手',
+  duration: '约 1–2 分钟',
+  extraLabel: '渡溪进度',
+  targetText: '顺利渡溪三次',
+  icon: '♒',
+  description: '踩准不断漂动的荷叶，带小青蛙逐格跳过四道水流，稳稳抵达开着花的对岸。',
+  controls: '点四向花瓣 / 方向键或 WASD',
+  limit: 75,
+  cta: '开始渡溪',
+  rules: [
+    '每局要完成三次渡溪；每次穿过四道速度和方向不同的荷叶水道。',
+    '小蛙会随脚下荷叶漂动，看准相邻水道的荷叶再跳；落水三次，本局就会结束。',
+    '触屏或鼠标点击画布下方四向花瓣；键盘使用方向键或 WASD 跳跃。',
+  ],
+};

@@ -1,0 +1,6 @@
+import { cloud, svg } from '@playground/game-sdk/art';
+
+export const art = () =>
+  svg(
+    `<rect width="600" height="360" fill="#f4eadb"/>${cloud(92, 58, 0.45)}${cloud(505, 70, 0.32)}<path d="M0 105q120 25 240 0t360 8v185q-130-22-270 0T0 288Z" fill="#9fcbd0"/><path d="M0 94q145 28 290 0t310 11v30q-140-24-292 0T0 124Z" fill="#9fbd8c"/><path d="M0 286q135-24 275 0t325-7v81H0Z" fill="#9fbd8c"/><g fill="#79a66f" stroke="#f7eed2" stroke-width="5"><ellipse cx="108" cy="245" rx="50" ry="23"/><ellipse cx="274" cy="205" rx="50" ry="23"/><ellipse cx="438" cy="158" rx="50" ry="23"/><ellipse cx="330" cy="120" rx="50" ry="23"/></g><g transform="translate(274 180)"><ellipse rx="24" ry="20" fill="#76ad72"/><circle cx="-9" cy="-18" r="9" fill="#76ad72"/><circle cx="9" cy="-18" r="9" fill="#76ad72"/><circle cx="-7" cy="-18" r="2.5" fill="#263d35"/><circle cx="7" cy="-18" r="2.5" fill="#263d35"/><path d="M-7 3q7 7 14 0" fill="none" stroke="#fff8e6" stroke-width="3" stroke-linecap="round"/></g><g fill="#efc66d"><circle cx="510" cy="304" r="10"/><circle cx="535" cy="292" r="8"/><circle cx="555" cy="310" r="9"/></g><text x="300" y="340" fill="#655e55" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle">踩准荷叶，轻轻一跳</text>`,
+  );

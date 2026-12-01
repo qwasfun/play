@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-frog-crossing": "1.0.0",
     "@playground/game-pot-hanoi": "1.0.0",
     "@playground/game-leaf-parachute": "1.0.0",
     "@playground/game-garden-plots": "1.0.0",
