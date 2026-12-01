@@ -106,13 +106,14 @@ export async function play({ page, mobile, point }) {
       await tapControl(258);
       await page.clock.runFor(inputStep);
     }
-    if (crossing === 0) {
-      const firstScore = Number(await page.locator('#live-score').innerText());
-      const hint = await page.locator('#game-hint').innerText();
-      ensure(firstScore === 400, `未完成第一次荷叶渡溪：${firstScore} 分，${hint}`);
-    }
+    const liveScore = Number(await page.locator('#live-score').innerText());
+    const hint = await page.locator('#game-hint').innerText();
+    ensure(
+      liveScore === (crossing + 1) * FROG_CROSSING.crossingScore,
+      `未完成第 ${crossing + 1} 次荷叶渡溪：${liveScore} 分，${hint}`,
+    );
     if (crossing < FROG_CROSSING.crossings - 1)
-      await page.clock.runFor(FROG_CROSSING.transition * 1000 - inputStep);
+      await page.clock.runFor(FROG_CROSSING.transition * 1000 - inputStep + 50);
   }
   await page.locator('.result-card').waitFor();
   ensure(
