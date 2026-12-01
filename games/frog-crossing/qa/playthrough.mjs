@@ -111,7 +111,8 @@ export async function play({ page, mobile, point }) {
       const hint = await page.locator('#game-hint').innerText();
       ensure(firstScore === 400, `未完成第一次荷叶渡溪：${firstScore} 分，${hint}`);
     }
-    if (crossing < FROG_CROSSING.crossings - 1) await page.clock.runFor(700);
+    if (crossing < FROG_CROSSING.crossings - 1)
+      await page.clock.runFor(FROG_CROSSING.transition * 1000 - inputStep);
   }
   await page.locator('.result-card').waitFor();
   ensure(
