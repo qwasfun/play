@@ -84,6 +84,10 @@ export async function play({ page, mobile }) {
     await canvas.focus();
     await canvas.press('ArrowLeft');
     await page.clock.runFor(150);
+    ensure(
+      (await page.locator('#game-hint').innerText()).includes('岸边'),
+      '键盘方向键未能移动岸边小蛙',
+    );
     await canvas.press('d');
   }
   await page.clock.runFor(150);
@@ -109,8 +113,7 @@ export async function play({ page, mobile }) {
 
   for (let crossing = 0; crossing < FROG_CROSSING.crossings; crossing++) {
     for (let row = 0; row <= FROG_CROSSING.lanes; row++) {
-      if (mobile) await tapControl(258);
-      else await canvas.press(row % 2 ? 'w' : 'ArrowUp');
+      await tapControl(258);
       await page.clock.runFor(150);
     }
     if (crossing === 0)
