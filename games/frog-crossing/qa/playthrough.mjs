@@ -92,6 +92,21 @@ export async function play({ page, mobile }) {
     '左右输入未能移动岸边小蛙',
   );
 
+  // The directional-input check intentionally moves the frog before the timed
+  // crossing. Start a fresh run so the complete playthrough always begins from
+  // the centered bank at t=0, independent of rendering and focus timing.
+  await page.locator('#restart').click();
+  const centered = page.waitForResponse(
+    (response) =>
+      response.url().includes('/v1/runs') &&
+      response.request().method() === 'POST' &&
+      response.ok(),
+  );
+  await page.locator('[data-action="again"]').click();
+  await centered;
+  await page.locator('#pause:enabled').waitFor();
+  await resumeIfNeeded(page);
+
   for (let crossing = 0; crossing < FROG_CROSSING.crossings; crossing++) {
     for (let row = 0; row <= FROG_CROSSING.lanes; row++) {
       if (mobile) await tapControl(258);
