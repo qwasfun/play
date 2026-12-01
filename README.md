@@ -45,7 +45,8 @@
 | [花溪搭桥](games/brook-bridges/README.md)  | [双萤穿花](games/twin-fireflies/README.md)   | [林间安帐](games/forest-camp/README.md)    |
 | [叶篮寻果](games/acorn-shuffle/README.md)  | [花笺折印](games/petal-fold/README.md)       | [月蛾追光](games/moon-moth/README.md)      |
 | [花影叠窗](games/flower-overlap/README.md) | [花洒浇园](games/garden-sprinkler/README.md) | [茶花拈数](games/camellia-nim/README.md)   |
-| [松果滑盘](games/acorn-glide/README.md)    | [花圃分畦](games/garden-plots/README.md)     | [叶伞轻降](games/leaf-parachute/README.md) |\n| [花盆搬家](games/pot-hanoi/README.md)      |                                              |                                            |
+| [松果滑盘](games/acorn-glide/README.md)    | [花圃分畦](games/garden-plots/README.md)     | [叶伞轻降](games/leaf-parachute/README.md) |
+| [花盆搬家](games/pot-hanoi/README.md)      |                                              |                                            |
 
 ## 本地运行
 
