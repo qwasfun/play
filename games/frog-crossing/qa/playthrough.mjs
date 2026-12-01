@@ -11,6 +11,7 @@ async function resumeIfNeeded(page) {
 
 export async function play({ page, mobile, point }) {
   const canvas = page.locator('#game-canvas');
+  const inputStep = 200;
   for (const [width, height] of [
     [375, 812],
     [812, 375],
@@ -67,19 +68,19 @@ export async function play({ page, mobile, point }) {
 
   if (mobile) {
     await tapControl(160);
-    await page.clock.runFor(150);
+    await page.clock.runFor(inputStep);
     await tapControl(440);
   } else {
     await canvas.focus();
     await canvas.press('ArrowLeft');
-    await page.clock.runFor(150);
+    await page.clock.runFor(inputStep);
     ensure(
       (await page.locator('#game-hint').innerText()).includes('岸边'),
       '键盘方向键未能移动岸边小蛙',
     );
     await canvas.press('d');
   }
-  await page.clock.runFor(150);
+  await page.clock.runFor(inputStep);
   ensure(
     (await page.locator('#game-hint').innerText()).includes('岸边'),
     '左右输入未能移动岸边小蛙',
@@ -103,7 +104,7 @@ export async function play({ page, mobile, point }) {
   for (let crossing = 0; crossing < FROG_CROSSING.crossings; crossing++) {
     for (let row = 0; row <= FROG_CROSSING.lanes; row++) {
       await tapControl(258);
-      await page.clock.runFor(150);
+      await page.clock.runFor(inputStep);
     }
     if (crossing === 0) {
       const firstScore = Number(await page.locator('#live-score').innerText());
