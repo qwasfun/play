@@ -1,3 +1,4 @@
+import { art as gardenTrafficArt } from '@playground/game-garden-traffic/art';
 import { art as frogCrossingArt } from '@playground/game-frog-crossing/art';
 import { art as potHanoiArt } from '@playground/game-pot-hanoi/art';
 import { art as leafParachuteArt } from '@playground/game-leaf-parachute/art';
@@ -61,6 +62,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'garden-traffic': gardenTrafficArt,
   'frog-crossing': frogCrossingArt,
   'pot-hanoi': potHanoiArt,
   'leaf-parachute': leafParachuteArt,

@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'garden-traffic',
+  title: '花车出园',
+  english: 'GARDEN TRAFFIC',
+  category: '滑车规划',
+  tag: '动脑',
+  duration: '约 2–3 分钟',
+  extraLabel: '花园进度',
+  targetText: '整理三座花园',
+  icon: '▦',
+  description: '沿花车自身的方向逐格挪动，为金色花车清出一条通往右侧花门的小径。',
+  controls: '点花车与四向花瓣 / 空格选车、方向键移动 / Z 撤销',
+  limit: 180,
+  undo: true,
+  cta: '开始挪车',
+  rules: [
+    '每局整理三座 6×6 花园；横车只能左右移动，竖车只能上下移动。',
+    '选中花车后逐格挪动，不能重叠或越界；把金色花车送到右侧花门即可进入下一座花园。',
+    '触屏或鼠标点花车再点四向花瓣；键盘用空格切换花车、方向键或 WASD 移动，Z 可撤销。',
+  ],
+};
