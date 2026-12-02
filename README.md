@@ -22,7 +22,7 @@
 
 ### 游戏与操作说明
 
-各游戏 README 包含玩法、输入方式、计分与设计说明。果园分篮、纸鸢乘风、茶席四方、花笺逐风、花房暗语、微光花径、露珠相逢、叶舟托露、花钿入匣、蝶影寻芳、花篱成环、花轮接露、风铃排音、茶炉候火、花窗点彩、蜂环逐蜜、花格成序、露珠跳荷、花镜引光、藤蔓轻荡、花溪搭桥、双萤穿花、林间安帐、叶篮寻果、花笺折印、月蛾追光、花影叠窗、花洒浇园、茶花拈数、松果滑盘、花圃分畦、叶伞轻降、花盆搬家和小蛙渡溪目前仅提供普通模式，其余游戏还提供递进关卡。
+各游戏 README 包含玩法、输入方式、计分与设计说明。果园分篮、纸鸢乘风、茶席四方、花笺逐风、花房暗语、微光花径、露珠相逢、叶舟托露、花钿入匣、蝶影寻芳、花篱成环、花轮接露、风铃排音、茶炉候火、花窗点彩、蜂环逐蜜、花格成序、露珠跳荷、花镜引光、藤蔓轻荡、花溪搭桥、双萤穿花、林间安帐、叶篮寻果、花笺折印、月蛾追光、花影叠窗、花洒浇园、茶花拈数、松果滑盘、花圃分畦、叶伞轻降、花盆搬家、小蛙渡溪和花车出园目前仅提供普通模式，其余游戏还提供递进关卡。
 
 | 游戏                                       | 游戏                                         | 游戏                                       |
 | ------------------------------------------ | -------------------------------------------- | ------------------------------------------ |
@@ -46,7 +46,7 @@
 | [叶篮寻果](games/acorn-shuffle/README.md)  | [花笺折印](games/petal-fold/README.md)       | [月蛾追光](games/moon-moth/README.md)      |
 | [花影叠窗](games/flower-overlap/README.md) | [花洒浇园](games/garden-sprinkler/README.md) | [茶花拈数](games/camellia-nim/README.md)   |
 | [松果滑盘](games/acorn-glide/README.md)    | [花圃分畦](games/garden-plots/README.md)     | [叶伞轻降](games/leaf-parachute/README.md) |
-| [花盆搬家](games/pot-hanoi/README.md)      | [小蛙渡溪](games/frog-crossing/README.md)    |                                            |
+| [花盆搬家](games/pot-hanoi/README.md)      | [小蛙渡溪](games/frog-crossing/README.md)    | [花车出园](games/garden-traffic/README.md) |
 
 ## 本地运行
 
