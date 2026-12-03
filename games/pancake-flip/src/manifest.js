@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'pancake-flip',
+  title: '花饼翻锅',
+  english: 'PANCAKE FLIP',
+  category: '双段反应',
+  tag: '动手',
+  duration: '约 1–2 分钟',
+  extraLabel: '翻饼进度',
+  targetText: '接住八张花饼',
+  icon: '🥞',
+  description: '看准金色火候抛起花饼，再趁它落下前把锅移到亮起的灶位。',
+  controls: '点击火候区与灶位 / 空格抛饼 / A、S、D 移锅',
+  limit: 75,
+  cta: '热一热平底锅',
+  lives: 3,
+  rules: [
+    '每轮第一次点击开始蓄力；指针进入金色火候区后再次点击，把花饼稳稳抛起。',
+    '花饼在空中时，把锅移到亮起的左、中或右灶位。手机点击灶位，键盘用 A、S、D 或左右方向键。',
+    '接住一张得 150 分，共八张、满分 1200。蓄力过早、过晚或接错位置都会失去一次机会。',
+  ],
+};
