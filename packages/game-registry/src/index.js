@@ -1,3 +1,5 @@
+import { manifest as beeSwap } from '@playground/game-bee-swap/manifest';
+import { rules as beeSwapRules } from '@playground/game-bee-swap/rules';
 import { manifest as pancakeFlip } from '@playground/game-pancake-flip/manifest';
 import { rules as pancakeFlipRules } from '@playground/game-pancake-flip/rules';
 import { manifest as gardenTraffic } from '@playground/game-garden-traffic/manifest';
@@ -191,12 +193,14 @@ export const games = [
   frogCrossing,
   gardenTraffic,
   pancakeFlip,
+  beeSwap,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'bee-swap': beeSwapRules,
   'pancake-flip': pancakeFlipRules,
   'garden-traffic': gardenTrafficRules,
   'frog-crossing': frogCrossingRules,
