@@ -1,3 +1,4 @@
+import { art as beeSwapArt } from '@playground/game-bee-swap/art';
 import { art as pancakeFlipArt } from '@playground/game-pancake-flip/art';
 import { art as gardenTrafficArt } from '@playground/game-garden-traffic/art';
 import { art as frogCrossingArt } from '@playground/game-frog-crossing/art';
@@ -63,6 +64,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'bee-swap': beeSwapArt,
   'pancake-flip': pancakeFlipArt,
   'garden-traffic': gardenTrafficArt,
   'frog-crossing': frogCrossingArt,

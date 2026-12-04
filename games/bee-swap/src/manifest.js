@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'bee-swap',
+  title: '花桥换队',
+  english: 'BEE BRIDGE',
+  category: '换位规划',
+  tag: '动脑',
+  duration: '约 2–3 分钟',
+  extraLabel: '过桥进度',
+  targetText: '换过三座花桥',
+  icon: '↔',
+  description: '两队小蜂在一格宽的花桥上相向而行，顺着各自方向走一步或跃过一只同伴，交换两岸。',
+  controls: '点小蜂移动 / 方向键选择 / 空格移动 / Z 撤销',
+  limit: 180,
+  cta: '来到第一座花桥',
+  undo: true,
+  rules: [
+    '每局整理三座花桥；黄色小蜂只能向右，青绿色小蜂只能向左，目标是让两队完全交换位置。',
+    '小蜂可以走进相邻空位，也可以越过恰好一只小蜂落到空位；不能后退，也不能越过两只。',
+    '点小蜂即可移动；键盘用左右方向键或 A、D 选择，空格或回车移动，Z 撤销。每座花桥 400 分，满分 1200。',
+  ],
+};
