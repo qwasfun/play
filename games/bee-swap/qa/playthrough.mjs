@@ -104,7 +104,7 @@ export async function play({ page, mobile, point, seed }) {
         '完成花桥后的撤销应被锁定',
       );
     }
-    if (roundIndex < rounds.length - 1) await page.clock.runFor(700);
+    if (roundIndex < rounds.length - 1) await page.clock.runFor(800);
   }
   await page.locator('.result-card').waitFor();
   ensure(
