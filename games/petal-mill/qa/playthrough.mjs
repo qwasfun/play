@@ -89,7 +89,12 @@ export async function play({ page, mobile, seed }) {
       await page.mouse.move(start.x, start.y);
       await page.mouse.down();
     }
-    for (let step = 0; step < PETAL_MILL.quarterTurns; step++) {
+    // CDP may deliver the first two synthetic touch moves in the same animation
+    // frame. The game correctly counts that as a cadence slip, so keep turning
+    // for one recovery segment just as a player would instead of assuming every
+    // synthetic move must score.
+    const pointerSteps = PETAL_MILL.quarterTurns + (mobile ? 1 : 0);
+    for (let step = 0; step < pointerSteps; step++) {
       if (step) await page.clock.runFor(180);
       quadrant = nextQuadrant(quadrant, round.direction);
       const target = physical(quadrant);
