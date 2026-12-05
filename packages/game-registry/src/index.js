@@ -1,3 +1,5 @@
+import { manifest as petalMill } from '@playground/game-petal-mill/manifest';
+import { rules as petalMillRules } from '@playground/game-petal-mill/rules';
 import { manifest as beeSwap } from '@playground/game-bee-swap/manifest';
 import { rules as beeSwapRules } from '@playground/game-bee-swap/rules';
 import { manifest as pancakeFlip } from '@playground/game-pancake-flip/manifest';
@@ -194,12 +196,14 @@ export const games = [
   gardenTraffic,
   pancakeFlip,
   beeSwap,
+  petalMill,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'petal-mill': petalMillRules,
   'bee-swap': beeSwapRules,
   'pancake-flip': pancakeFlipRules,
   'garden-traffic': gardenTrafficRules,
