@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'petal-mill',
+  title: '花轮磨香',
+  english: 'PETAL MILL',
+  category: '圆周节奏',
+  tag: '动手',
+  duration: '约 1–2 分钟',
+  extraLabel: '磨香进度',
+  targetText: '磨好三罐花香',
+  icon: '❋',
+  description: '握住花轮木柄，跟着顺逆方向不慌不忙地画圆，把三罐花香慢慢磨好。',
+  controls: '沿花轮画圆 / ← → 或 A、D 转轮',
+  limit: 90,
+  cta: '握住花轮木柄',
+  rules: [
+    '每局研磨三罐花香；看清花轮中央的方向提示，从木柄开始按住并沿圆周连续转动。',
+    '顺时针用右方向键或 D，逆时针用左方向键或 A。转错方向、转得过急或停顿太久会打滑。',
+    '稳定转过十二个四分之一圈即可磨好一罐，每罐 400 分，三罐满分 1200。',
+  ],
+};

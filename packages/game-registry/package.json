@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-petal-mill": "1.0.0",
     "@playground/game-bee-swap": "1.0.0",
     "@playground/game-pancake-flip": "1.0.0",
     "@playground/game-garden-traffic": "1.0.0",
