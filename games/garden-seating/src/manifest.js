@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'garden-seating',
+  title: '花宴排座',
+  english: 'GARDEN SEATING',
+  category: '线索排座',
+  tag: '动脑',
+  duration: '约 2–3 分钟',
+  extraLabel: '排座进度',
+  targetText: '排好三桌花宴',
+  icon: '♧',
+  description: '读懂相邻、左右与指定座位线索，交换四位花园小客人，让每桌花宴都坐得刚刚好。',
+  controls: '点两位客人交换 / 左右键选择 / 空格交换 / Z 撤销',
+  limit: 180,
+  cta: '来到第一桌花宴',
+  undo: true,
+  rules: [
+    '每桌有四把椅子和四位不同客人；阅读上方线索，找出唯一正确的从左到右座位顺序。',
+    '依次点两位客人即可交换；键盘用左右方向键或 A、D 选择，空格或回车拿起并交换，Z 撤销。',
+    '每局排好三桌，每桌 400 分，满分 1200。交换次数不扣分，180 秒到时按已完成桌数结算。',
+  ],
+};
