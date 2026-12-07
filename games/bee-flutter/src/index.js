@@ -30,6 +30,7 @@ export function createGame({ seed, onFinish = () => {}, sound = () => {} }) {
   let beeY = 240;
   let velocity = 0;
   let gateX = BEE_FLUTTER.gateStart;
+  let armed = false;
   let phase = 'flight';
   let transition = 0;
   let pulse = 0;
@@ -54,6 +55,7 @@ export function createGame({ seed, onFinish = () => {}, sound = () => {} }) {
     gateX = BEE_FLUTTER.gateStart;
     beeY = 240;
     velocity = 0;
+    armed = false;
     message = `第 ${gates + 1} 道花门来了，留意缺口的高度`;
   }
 
@@ -89,6 +91,7 @@ export function createGame({ seed, onFinish = () => {}, sound = () => {} }) {
 
   function flap() {
     if (finished || phase !== 'flight') return false;
+    armed = true;
     velocity = BEE_FLUTTER.flapSpeed;
     flaps++;
     pulse = Math.max(0.35, pulse);
@@ -105,6 +108,10 @@ export function createGame({ seed, onFinish = () => {}, sound = () => {} }) {
   }
 
   function stepFlight(dt) {
+    if (!armed) {
+      message = '轻点振翅开始，第一下会托起小蜂';
+      return;
+    }
     velocity = Math.min(245, velocity + BEE_FLUTTER.gravity * dt);
     beeY += velocity * dt;
     gateX -= gate().speed * dt;
@@ -164,6 +171,7 @@ export function createGame({ seed, onFinish = () => {}, sound = () => {} }) {
         beeY,
         velocity,
         gateX,
+        armed,
         gate: { ...gate() },
         course: course.map((entry) => ({ ...entry })),
         phase,

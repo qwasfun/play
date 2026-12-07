@@ -6,7 +6,7 @@ import { rules } from '../src/rules.js';
 function flyCourse(game, limit = 2400) {
   for (let step = 0; step < limit && !game.getState().finished; step++) {
     const state = game.getState();
-    if (state.phase === 'flight' && state.beeY > state.gate.center + 18)
+    if (state.phase === 'flight' && (!state.armed || state.beeY > state.gate.center + 18))
       game.input('key-down', { key: step % 2 ? ' ' : 'ArrowUp' });
     game.update(0.05);
   }
@@ -72,6 +72,7 @@ test('pointer, space, enter, up and W all flap while repeats stay harmless', () 
 
 test('missing the flower opening costs a leaf and locks flaps during recovery', () => {
   const game = createGame({ seed: 3 });
+  game.input('key-down', { key: ' ' });
   while (game.getState().phase === 'flight') game.update(0.05);
   const state = game.getState();
   assert.equal(state.lives, 2);
@@ -88,7 +89,11 @@ test('missing the flower opening costs a leaf and locks flaps during recovery', 
 test('three collisions end the run with an honest partial score', () => {
   const results = [];
   const game = createGame({ seed: 5, onFinish: (result) => results.push(result) });
-  for (let step = 0; step < 2000 && !game.getState().finished; step++) game.update(0.05);
+  for (let step = 0; step < 2000 && !game.getState().finished; step++) {
+    const state = game.getState();
+    if (state.phase === 'flight' && !state.armed) game.input('key-down', { key: ' ' });
+    game.update(0.05);
+  }
   assert.equal(results.length, 1);
   assert.equal(results[0].won, false);
   assert.equal(results[0].lives, 0);
