@@ -50,10 +50,7 @@ export async function play({ page, mobile, point }) {
 
   await canvas.focus();
   await page.keyboard.press('ArrowUp');
-  ensure(
-    (await page.locator('#live-extra').innerText()).includes('振翅 1 次'),
-    '键盘没有让小蜂振翅',
-  );
+  ensure((await page.locator('#game-hint').innerText()).includes('振翅啦'), '键盘没有让小蜂振翅');
 
   const restarted = page.waitForResponse(
     (response) =>
