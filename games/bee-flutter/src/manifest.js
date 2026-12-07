@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'bee-flutter',
+  title: '小蜂穿篱',
+  english: 'BEE FLUTTER',
+  category: '振翅穿越',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '穿篱进度',
+  targetText: '穿过十二道花篱',
+  icon: '≋',
+  lives: 3,
+  description: '轻点振翅，借着花香一升一落，从十二道藤蔓花门中轻盈穿过。',
+  controls: '轻点画布 / 空格、回车、↑ 或 W 振翅',
+  limit: 75,
+  cta: '跟小蜂一起振翅',
+  rules: [
+    '小蜂会向前飞，花篱从右侧靠近；轻点让它向上振翅，松开后会自然落下，对准花门中央穿过去。',
+    '手机轻点画布，电脑可点击鼠标，或按空格、回车、上方向键、W；连续猛点会飞得太高。',
+    '撞到藤蔓会失去一片护叶并重试当前花门。每穿过一道得 100 分，三片护叶或 75 秒用完即结束。',
+  ],
+};

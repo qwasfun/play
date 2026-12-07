@@ -1,3 +1,5 @@
+import { manifest as beeFlutter } from '@playground/game-bee-flutter/manifest';
+import { rules as beeFlutterRules } from '@playground/game-bee-flutter/rules';
 import { manifest as gardenSeating } from '@playground/game-garden-seating/manifest';
 import { rules as gardenSeatingRules } from '@playground/game-garden-seating/rules';
 import { manifest as petalMill } from '@playground/game-petal-mill/manifest';
@@ -200,12 +202,14 @@ export const games = [
   beeSwap,
   petalMill,
   gardenSeating,
+  beeFlutter,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'bee-flutter': beeFlutterRules,
   'garden-seating': gardenSeatingRules,
   'petal-mill': petalMillRules,
   'bee-swap': beeSwapRules,
