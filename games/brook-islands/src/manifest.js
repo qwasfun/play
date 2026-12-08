@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'brook-islands',
+  title: '花溪分岛',
+  english: 'BROOK ISLANDS',
+  category: '溪岛推理',
+  tag: '动脑',
+  duration: '约 2–3 分钟',
+  extraLabel: '分岛进度',
+  targetText: '理好三座花圃',
+  icon: '≋',
+  description: '根据数字花牌分出花岛，再让溪水连成一片，不留方方的积水潭。',
+  controls: '点格切换溪水/花地 / 方向键选择 / 空格标记 / Z 撤销',
+  limit: 180,
+  cta: '来到第一座花圃',
+  undo: true,
+  rules: [
+    '数字花牌属于花地，数字表示这座花岛共有多少格；每座花岛只能有一块数字牌。',
+    '花岛之间不能上下左右相连；所有溪水要连成一片，且不能出现 2×2 全是溪水的积水潭。',
+    '点击普通格会在未定、溪水和花地间循环；理好三座花圃，每座 400 分，满分 1200。',
+  ],
+};

@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'brook-islands': () => import('@playground/game-brook-islands'),
   'bee-flutter': () => import('@playground/game-bee-flutter'),
   'garden-seating': () => import('@playground/game-garden-seating'),
   'petal-mill': () => import('@playground/game-petal-mill'),
