@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'bubble-breath',
+  title: '花露吹泡',
+  english: 'BUBBLE BREATH',
+  category: '蓄气引导',
+  tag: '动手',
+  duration: '约 1–2 分钟',
+  extraLabel: '送泡进度',
+  targetText: '送八颗花露泡穿过花环',
+  icon: '◯',
+  lives: 3,
+  description: '先把花露泡吹到刚好的大小，再迎着微风左右轻推，送它穿过亮起的花环。',
+  controls: '按住吹泡、松开发射 / 轻点或 ← →、A D 引导',
+  limit: 75,
+  cta: '吹起第一颗花露泡',
+  rules: [
+    '按住画布、空格或回车给花露泡充气，在泡泡边缘落进金色大小环时松开；手机也可轻点一次开始、再点一次放飞。',
+    '泡泡升起后，轻点左右半边推动它，电脑可按左右方向键或 A、D，让它穿过上方亮起的花环。',
+    '每送进一颗得 150 分，共八颗、满分 1200。大小不合、吹破或错过花环都会失去一片护叶。',
+  ],
+};

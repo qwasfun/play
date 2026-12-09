@@ -1,0 +1,6 @@
+import { cloud, svg } from '@playground/game-sdk/art';
+
+export const art = () =>
+  svg(
+    `<rect width="600" height="360" fill="#f4eddf"/>${cloud(92, 62, 0.38)}${cloud(500, 76, 0.31)}<circle cx="505" cy="50" r="26" fill="#efc96f"/><path d="M0 286Q145 238 296 270t304-25v115H0Z" fill="#b8cfb5"/><g fill="none" stroke="#789b82" stroke-width="10"><circle cx="132" cy="104" r="48"/><circle cx="300" cy="82" r="54"/><circle cx="468" cy="112" r="45"/></g><g fill="#db9279"><circle cx="132" cy="54" r="11"/><circle cx="82" cy="104" r="11"/><circle cx="182" cy="104" r="11"/></g><g fill="#edc86e"><circle cx="300" cy="26" r="12"/><circle cx="246" cy="82" r="12"/><circle cx="354" cy="82" r="12"/></g><g fill="#dca088"><circle cx="468" cy="65" r="10"/><circle cx="423" cy="112" r="10"/><circle cx="513" cy="112" r="10"/></g><path d="M300 300C214 264 222 189 300 152c78 37 86 112 0 148Z" fill="#dcefeb" fill-opacity=".78" stroke="#6f9ca0" stroke-width="6"/><ellipse cx="282" cy="205" rx="20" ry="38" fill="#fff" fill-opacity=".5" transform="rotate(24 282 205)"/><path d="M300 145v-28" stroke="#edc76d" stroke-width="7" stroke-linecap="round" stroke-dasharray="9 9"/><text x="300" y="340" fill="#5e685d" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">吹到刚刚好，再迎着微风送进花环</text>`,
+  );
