@@ -1,3 +1,5 @@
+import { manifest as bubbleBreath } from '@playground/game-bubble-breath/manifest';
+import { rules as bubbleBreathRules } from '@playground/game-bubble-breath/rules';
 import { manifest as brookIslands } from '@playground/game-brook-islands/manifest';
 import { rules as brookIslandsRules } from '@playground/game-brook-islands/rules';
 import { manifest as beeFlutter } from '@playground/game-bee-flutter/manifest';
@@ -206,12 +208,14 @@ export const games = [
   gardenSeating,
   beeFlutter,
   brookIslands,
+  bubbleBreath,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'bubble-breath': bubbleBreathRules,
   'brook-islands': brookIslandsRules,
   'bee-flutter': beeFlutterRules,
   'garden-seating': gardenSeatingRules,

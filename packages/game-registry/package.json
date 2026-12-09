@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-bubble-breath": "1.0.0",
     "@playground/game-brook-islands": "1.0.0",
     "@playground/game-bee-flutter": "1.0.0",
     "@playground/game-garden-seating": "1.0.0",
