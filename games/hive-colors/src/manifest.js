@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'hive-colors',
+  title: '蜂巢染彩',
+  english: 'HIVE COLORS',
+  category: '邻色推理',
+  tag: '动脑',
+  duration: '约 1–2 分钟',
+  extraLabel: '染彩进度',
+  targetText: '染好三座蜂巢花房',
+  icon: '⬡',
+  description: '轮换相连花房的颜色，让每对邻居都不撞色，把蜂巢染成清爽的小花窗。',
+  controls: '点花房换色 / 方向键选择 / 空格或回车换色 / Z 撤销',
+  limit: 150,
+  cta: '来到第一座蜂巢',
+  undo: true,
+  rules: [
+    '每座蜂巢由相连的六角花房组成；轮换花房的珊瑚、嫩叶与晨露三种颜色，让所有相邻花房颜色不同。',
+    '带金色花蕊的花房是固定提示，不能改色。点击普通花房换色；键盘用方向键选择，空格或回车换色，Z 撤销。',
+    '依次染好三座蜂巢，每座 400 分，满分 1200。换色次数不扣分，150 秒到时按已完成蜂巢数结算。',
+  ],
+};
