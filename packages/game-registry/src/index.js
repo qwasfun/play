@@ -1,3 +1,5 @@
+import { manifest as hiveColors } from '@playground/game-hive-colors/manifest';
+import { rules as hiveColorsRules } from '@playground/game-hive-colors/rules';
 import { manifest as bubbleBreath } from '@playground/game-bubble-breath/manifest';
 import { rules as bubbleBreathRules } from '@playground/game-bubble-breath/rules';
 import { manifest as brookIslands } from '@playground/game-brook-islands/manifest';
@@ -209,12 +211,14 @@ export const games = [
   beeFlutter,
   brookIslands,
   bubbleBreath,
+  hiveColors,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'hive-colors': hiveColorsRules,
   'bubble-breath': bubbleBreathRules,
   'brook-islands': brookIslandsRules,
   'bee-flutter': beeFlutterRules,

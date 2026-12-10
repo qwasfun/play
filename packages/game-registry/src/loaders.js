@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'hive-colors': () => import('@playground/game-hive-colors'),
   'bubble-breath': () => import('@playground/game-bubble-breath'),
   'brook-islands': () => import('@playground/game-brook-islands'),
   'bee-flutter': () => import('@playground/game-bee-flutter'),
