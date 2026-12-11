@@ -56,7 +56,7 @@ export async function play({ page, mobile, point, seed: _seed }) {
     await page.keyboard.press('ArrowLeft');
   }
   ensure(
-    (await page.locator('#live-extra').innerText()).includes('导流 1 次'),
+    (await page.locator('#game-hint').innerText()).includes('叶门拨向左边'),
     '真实输入没有拨动叶门',
   );
 
