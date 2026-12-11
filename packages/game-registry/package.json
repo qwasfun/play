@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-petal-router": "1.0.0",
     "@playground/game-hive-colors": "1.0.0",
     "@playground/game-bubble-breath": "1.0.0",
     "@playground/game-brook-islands": "1.0.0",

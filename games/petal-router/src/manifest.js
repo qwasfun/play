@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'petal-router',
+  title: '花瓣分流',
+  english: 'PETAL ROUTER',
+  category: '识色导流',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '分流进度',
+  targetText: '把十六片花瓣送进同色花篮',
+  icon: '⌁',
+  lives: 3,
+  description: '看清飘落花瓣的颜色，及时拨动分岔口的叶门，把它送进同色的小花篮。',
+  controls: '轻点左/右花篮 / ← → 或 A、D 拨叶 / 空格或回车换向',
+  limit: 75,
+  cta: '接住第一片花瓣',
+  rules: [
+    '花瓣从花藤上依次飘落；珊瑚花瓣要去左边花篮，晨露花瓣要去右边花篮。',
+    '在花瓣抵达分岔口前轻点左、右半边拨动叶门；电脑也可按 ← →、A D，空格或回车会把叶门换向。',
+    '正确分流一片得 75 分，共十六片、满分 1200。送错或来不及拨叶会失去一片护叶，三次失误或 75 秒到时结束。',
+  ],
+};
