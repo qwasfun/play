@@ -1,3 +1,4 @@
+import { art as petalFloodArt } from '@playground/game-petal-flood/art';
 import { art as petalRouterArt } from '@playground/game-petal-router/art';
 import { art as hiveColorsArt } from '@playground/game-hive-colors/art';
 import { art as bubbleBreathArt } from '@playground/game-bubble-breath/art';
@@ -71,6 +72,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'petal-flood': petalFloodArt,
   'petal-router': petalRouterArt,
   'hive-colors': hiveColorsArt,
   'bubble-breath': bubbleBreathArt,

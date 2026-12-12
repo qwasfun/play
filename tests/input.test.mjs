@@ -152,12 +152,17 @@ test('shift changing keyup letter case cannot leave keyboard owner stuck', () =>
 });
 test('number keys reach games that offer direct numbered choices', () => {
   const { canvas, events } = setup();
-  canvas.emit('keydown', { key: '2', repeat: false });
-  canvas.emit('keyup', { key: '2' });
-  assert.deepEqual(events, [
-    ['key-down', { key: '2', repeat: false }],
-    ['key-up', { key: '2' }],
-  ]);
+  for (const key of ['1', '2', '3', '4']) {
+    canvas.emit('keydown', { key, repeat: false });
+    canvas.emit('keyup', { key });
+  }
+  assert.deepEqual(
+    events,
+    ['1', '2', '3', '4'].flatMap((key) => [
+      ['key-down', { key, repeat: false }],
+      ['key-up', { key }],
+    ]),
+  );
 });
 test('drag moves follow only the owning pointer and stop on cancellation', () => {
   const { canvas, controls, events } = setup();
