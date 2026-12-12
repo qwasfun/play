@@ -23,6 +23,7 @@ export function bindGameInput(canvas, { isRunning, onInput, onUpdate, onPause, s
     '1',
     '2',
     '3',
+    '4',
     'Backspace',
   ]);
   const coordinates = (event) => {
