@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'petal-flood': () => import('@playground/game-petal-flood'),
   'petal-router': () => import('@playground/game-petal-router'),
   'hive-colors': () => import('@playground/game-hive-colors'),
   'bubble-breath': () => import('@playground/game-bubble-breath'),

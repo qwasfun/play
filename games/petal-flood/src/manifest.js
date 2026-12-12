@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'petal-flood',
+  title: '花毯漫染',
+  english: 'PETAL FLOOD',
+  category: '漫染规划',
+  tag: '动脑',
+  duration: '约 1–2 分钟',
+  extraLabel: '漫染进度',
+  targetText: '染满三座花圃',
+  icon: '▦',
+  description: '从左上角选花染向外铺开，用尽量少的换色把整张花毯染成同一种颜色。',
+  controls: '点花染碟 / ← → 选择、空格确认 / 1–4 直选 / Z 撤销',
+  limit: 150,
+  cta: '调好第一碟花染',
+  undo: true,
+  rules: [
+    '每次选择一碟花染，左上角相连的同色花格会一起换色，并把紧邻的新颜色花格纳入花毯。',
+    '观察颜色边界，安排扩散顺序；点击下方花染碟，电脑也可按 ← → 选择、空格或回车确认，数字 1–4 直选，Z 撤销。',
+    '在每座花圃的步数预算内染满花毯。共三座，每座 400 分、满分 1200；步数用尽或 150 秒到时按已完成花圃结算。',
+  ],
+};
