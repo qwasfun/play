@@ -1,3 +1,5 @@
+import { manifest as fireflyLens } from '@playground/game-firefly-lens/manifest';
+import { rules as fireflyLensRules } from '@playground/game-firefly-lens/rules';
 import { manifest as petalFlood } from '@playground/game-petal-flood/manifest';
 import { rules as petalFloodRules } from '@playground/game-petal-flood/rules';
 import { manifest as petalRouter } from '@playground/game-petal-router/manifest';
@@ -218,12 +220,14 @@ export const games = [
   hiveColors,
   petalRouter,
   petalFlood,
+  fireflyLens,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'firefly-lens': fireflyLensRules,
   'petal-flood': petalFloodRules,
   'petal-router': petalRouterRules,
   'hive-colors': hiveColorsRules,

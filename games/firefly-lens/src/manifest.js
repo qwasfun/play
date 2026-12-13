@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'firefly-lens',
+  title: '萤窗追焦',
+  english: 'FIREFLY LENS',
+  category: '追焦反应',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '取景进度',
+  targetText: '稳稳追住八只萤火，对焦完成后按下快门',
+  icon: '◎',
+  lives: 3,
+  description: '在花影间移动圆形取景窗，让金色萤火留在镜头里，等焦圈合拢再轻轻按下快门。',
+  controls: '拖动取景窗 · 方向键 / WASD · 空格快门',
+  limit: 75,
+  cta: '打开萤窗，追一束微光',
+  rules: [
+    '每轮找出带花瓣光晕的金色萤火，把圆形取景窗移过去并持续追住，焦圈会逐渐合拢。',
+    '手机和鼠标拖动取景窗，再点下方快门；键盘用方向键或 WASD 移动，空格或回车拍摄。',
+    '对焦完成后拍摄得 150 分，共八张、满分 1200。未对焦就拍会用掉一片相纸，三片用完或 75 秒到时结束。',
+  ],
+};
