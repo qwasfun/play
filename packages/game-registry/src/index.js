@@ -1,3 +1,5 @@
+import { manifest as dewUntangle } from '@playground/game-dew-untangle/manifest';
+import { rules as dewUntangleRules } from '@playground/game-dew-untangle/rules';
 import { manifest as fireflyLens } from '@playground/game-firefly-lens/manifest';
 import { rules as fireflyLensRules } from '@playground/game-firefly-lens/rules';
 import { manifest as petalFlood } from '@playground/game-petal-flood/manifest';
@@ -221,12 +223,14 @@ export const games = [
   petalRouter,
   petalFlood,
   fireflyLens,
+  dewUntangle,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'dew-untangle': dewUntangleRules,
   'firefly-lens': fireflyLensRules,
   'petal-flood': petalFloodRules,
   'petal-router': petalRouterRules,

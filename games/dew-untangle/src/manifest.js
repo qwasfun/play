@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'dew-untangle',
+  title: '露珠解结',
+  english: 'DEW UNTANGLE',
+  category: '藤线解结',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '解结进度',
+  targetText: '舒展三丛藤线',
+  icon: '⌘',
+  description: '拖动晨露节点，让藤线彼此不再交叉，在花园里舒展开三丛温柔线结。',
+  controls: '拖动露珠 / 数字选中、方向键移动 / Q E 换珠',
+  limit: 150,
+  cta: '拨开第一串露珠',
+  rules: [
+    '每颗露珠由藤线相连；拖动露珠改变藤线位置，红色表示仍与别的藤线交叉，绿色表示已经舒展开。',
+    '手机和鼠标直接拖动露珠；电脑也可按数字 1–8 选中露珠，再用方向键或 WASD 移动，Q/E 切换露珠。',
+    '把当前藤丛的交叉数降到 0 即完成。共三丛，每丛 400 分、满分 1200；150 秒到时按已解开的藤丛结算。',
+  ],
+};
