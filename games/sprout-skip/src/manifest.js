@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'sprout-skip',
+  title: '芽芽跳藤',
+  english: 'SPROUT SKIP',
+  category: '跳藤反应',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '跳藤进度',
+  targetText: '看准藤绳靠近地面的时机，带小芽连续跳过三段藤圈',
+  icon: '♧',
+  lives: 3,
+  description: '藤绳一圈圈掠过花圃，等它靠近脚边时轻轻起跳，让小芽越跳越轻快。',
+  controls: '点击 / 轻触 · 空格 / 回车 / ↑ / W 起跳',
+  limit: 75,
+  cta: '走进花圃，跳过第一圈藤',
+  rules: [
+    '藤绳绕花圃旋转，接近脚边时提示会变成“藤绳靠近啦”；在它扫过前起跳即可安全越过。',
+    '手机轻触画布、鼠标点击，或按空格、回车、方向键上、W 起跳；长按与按键重复不会连续触发。',
+    '每跳过一圈得 50 分，每八圈进入更快的一段，共二十四圈、满分 1200。漏跳会掉一片叶子，三片叶子用完或 75 秒到时结束。',
+  ],
+};

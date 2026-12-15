@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-sprout-skip": "1.0.0",
     "@playground/game-dew-untangle": "1.0.0",
     "@playground/game-firefly-lens": "1.0.0",
     "@playground/game-petal-flood": "1.0.0",
