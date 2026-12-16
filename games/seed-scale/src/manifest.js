@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'seed-scale',
+  title: '花籽辨重',
+  english: 'SEED SCALE',
+  category: '称重推理',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '辨重进度',
+  targetText: '找出三袋重花籽',
+  icon: '⚖',
+  description: '把花籽袋分放到天平两边，用两次称量留下的线索，找出唯一较重的一袋。',
+  controls: '点花籽袋换盘 / 数字选袋、A D 放盘、S 收回 / 空格称量 / 回车确认',
+  limit: 150,
+  cta: '摆好第一架花籽天平',
+  rules: [
+    '每轮只有一袋花籽稍重。轻点花籽袋可在架上、左盘、右盘之间移动；两边袋数相同且不为空时才能称量。',
+    '每轮恰好称量两次，再选中你认为较重的花籽袋确认。电脑可按数字选袋，A/D 放到左右盘、S 收回、空格称量、回车确认。',
+    '依次从 4、6、8 袋花籽中辨重，每轮 400 分、满分 1200。猜错会立即结束，150 秒到时按已完成轮数结算。',
+  ],
+};

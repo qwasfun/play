@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'seed-scale': () => import('@playground/game-seed-scale'),
   'sprout-skip': () => import('@playground/game-sprout-skip'),
   'dew-untangle': () => import('@playground/game-dew-untangle'),
   'firefly-lens': () => import('@playground/game-firefly-lens'),
