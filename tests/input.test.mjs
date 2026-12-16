@@ -152,13 +152,14 @@ test('shift changing keyup letter case cannot leave keyboard owner stuck', () =>
 });
 test('number keys reach games that offer direct numbered choices', () => {
   const { canvas, events } = setup();
-  for (const key of ['1', '2', '3', '4']) {
+  const numberKeys = ['1', '2', '3', '4', '5', '6', '7', '8'];
+  for (const key of numberKeys) {
     canvas.emit('keydown', { key, repeat: false });
     canvas.emit('keyup', { key });
   }
   assert.deepEqual(
     events,
-    ['1', '2', '3', '4'].flatMap((key) => [
+    numberKeys.flatMap((key) => [
       ['key-down', { key, repeat: false }],
       ['key-up', { key }],
     ]),
