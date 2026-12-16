@@ -1,3 +1,5 @@
+import { manifest as seedScale } from '@playground/game-seed-scale/manifest';
+import { rules as seedScaleRules } from '@playground/game-seed-scale/rules';
 import { manifest as sproutSkip } from '@playground/game-sprout-skip/manifest';
 import { rules as sproutSkipRules } from '@playground/game-sprout-skip/rules';
 import { manifest as dewUntangle } from '@playground/game-dew-untangle/manifest';
@@ -227,12 +229,14 @@ export const games = [
   fireflyLens,
   dewUntangle,
   sproutSkip,
+  seedScale,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'seed-scale': seedScaleRules,
   'sprout-skip': sproutSkipRules,
   'dew-untangle': dewUntangleRules,
   'firefly-lens': fireflyLensRules,
