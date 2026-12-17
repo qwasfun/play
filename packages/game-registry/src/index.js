@@ -1,3 +1,5 @@
+import { manifest as snailShelter } from '@playground/game-snail-shelter/manifest';
+import { rules as snailShelterRules } from '@playground/game-snail-shelter/rules';
 import { manifest as seedScale } from '@playground/game-seed-scale/manifest';
 import { rules as seedScaleRules } from '@playground/game-seed-scale/rules';
 import { manifest as sproutSkip } from '@playground/game-sprout-skip/manifest';
@@ -230,12 +232,14 @@ export const games = [
   dewUntangle,
   sproutSkip,
   seedScale,
+  snailShelter,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'snail-shelter': snailShelterRules,
   'seed-scale': seedScaleRules,
   'sprout-skip': sproutSkipRules,
   'dew-untangle': dewUntangleRules,
