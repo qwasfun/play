@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'snail-shelter',
+  title: '蜗牛收壳',
+  english: 'SNAIL SHELTER',
+  category: '收壳反应',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '花径天气',
+  targetText: '松开前行、按住收壳，躲过三段花径里的露珠与叶影',
+  icon: '◉',
+  lives: 3,
+  description: '小蜗牛沿花径慢慢出发，看见露珠或叶影靠近时收进壳里，晴朗后再探头赶路。',
+  controls: '按住画布收壳，松开继续 · 空格 / 回车 / ↓ / S',
+  limit: 60,
+  cta: '探出触角，走向第一片花叶',
+  rules: [
+    '小蜗牛探头时才会沿花径前进；提示变成“收壳”后，按住画布或按键躲进壳里。',
+    '手机、鼠标按住画布，或按住空格、回车、方向键下、S 收壳；松开后继续前行。一直收壳会停在原地。',
+    '每安全躲过一次天气得 100 分，每四次进入下一段，共十二次、满分 1200。被淋到或扫到会掉一片护叶，三片用完或 60 秒到时结束。',
+  ],
+};
