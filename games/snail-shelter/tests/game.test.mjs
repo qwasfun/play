@@ -89,6 +89,21 @@ test('early hiding freezes approach and cancel or release resumes progress', () 
   assert.equal(game.getState().phase, 'warning');
 });
 
+test('mixed pointer and keyboard holds release independently without exposing the snail', () => {
+  const game = createGame({ seed: 21 });
+  game.input('primary-down', { x: 300, y: 260 });
+  game.input('key-down', { key: 'Enter', repeat: false });
+  game.input('primary-up', { x: 300, y: 260 });
+  assert.equal(game.getState().sheltered, true);
+  const stopped = game.getState().timer;
+  game.update(0.4);
+  assert.equal(game.getState().timer, stopped);
+  game.input('key-up', { key: 'Enter' });
+  assert.equal(game.getState().sheltered, false);
+  game.update(0.2);
+  assert.ok(game.getState().timer < stopped);
+});
+
 test('missing three weather windows spends three leaves and finishes once', () => {
   const results = [];
   const game = createGame({ seed: 29, onFinish: (result) => results.push(result) });
