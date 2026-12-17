@@ -1,0 +1,6 @@
+import { cloud, svg } from '@playground/game-sdk/art';
+
+export const art = () =>
+  svg(
+    `<rect width="600" height="360" fill="#f5eee3"/>${cloud(82, 46, 0.19)}${cloud(487, 66, 0.14)}<rect x="44" y="38" width="512" height="282" rx="48" fill="#cbdcc5"/><path d="M68 272Q180 218 296 267T532 250" fill="none" stroke="#ead6a9" stroke-width="38" stroke-linecap="round"/><g fill="#e9b48f"><circle cx="112" cy="108" r="13"/><circle cx="493" cy="126" r="10"/></g><g transform="translate(295 239)"><ellipse cx="-47" cy="24" rx="55" ry="22" fill="#7fa77c"/><circle cx="-70" cy="8" r="21" fill="#93b688"/><path d="M-82-8L-92-32M-61-8L-54-34" stroke="#657d68" stroke-width="5" stroke-linecap="round"/><circle cx="-93" cy="-34" r="4" fill="#5c665d"/><circle cx="-53" cy="-36" r="4" fill="#5c665d"/><circle cx="10" cy="5" r="51" fill="#c88768"/><path d="M10-27Q44-18 38 14Q33 44-2 39Q-32 34-30 6Q-28-18-6-18Q17-18 20 3Q22 22 4 24" fill="none" stroke="#f0c69e" stroke-width="9" stroke-linecap="round"/></g><g fill="#78a3bb"><path d="M407 75Q423 99 407 116Q391 99 407 75"/><path d="M452 101Q466 121 452 136Q438 121 452 101"/></g><rect x="173" y="315" width="254" height="31" rx="16" fill="#fff8e8"/><text x="300" y="336" fill="#5c665e" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">天气靠近，按住收壳</text>`,
+  );
