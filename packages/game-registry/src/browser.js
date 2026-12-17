@@ -1,3 +1,4 @@
+import { art as snailShelterArt } from '@playground/game-snail-shelter/art';
 import { art as seedScaleArt } from '@playground/game-seed-scale/art';
 import { art as sproutSkipArt } from '@playground/game-sprout-skip/art';
 import { art as dewUntangleArt } from '@playground/game-dew-untangle/art';
@@ -76,6 +77,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'snail-shelter': snailShelterArt,
   'seed-scale': seedScaleArt,
   'sprout-skip': sproutSkipArt,
   'dew-untangle': dewUntangleArt,
