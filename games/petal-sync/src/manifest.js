@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'petal-sync',
+  title: '花轮同调',
+  english: 'PETAL SYNC',
+  category: '联动旋轮',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '同调进度',
+  targetText: '对齐三组花轮',
+  icon: '✿',
+  undo: true,
+  description: '转动一枚花轮时，相连的花轮会反向转动；把所有金色花瓣一起朝向晨光。',
+  controls: '点花轮转动 / 方向键选择 / 空格或回车转动 / Z 撤销',
+  limit: 150,
+  cta: '转动第一枚花轮',
+  rules: [
+    '每枚花轮都有一片金色花瓣。点一枚花轮，它会顺时针转四分之一圈，相连的花轮会同时反向转四分之一圈。',
+    '手机或鼠标直接点花轮；电脑也可用方向键选择，按空格或回车转动，按 Z 或“撤销”退回上一步。',
+    '让一组花轮的金色花瓣全部朝上即可得 400 分，共三组、满分 1200。150 秒到时按已经完成的组数结算。',
+  ],
+};
