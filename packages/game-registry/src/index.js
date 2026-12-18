@@ -1,3 +1,5 @@
+import { manifest as petalSync } from '@playground/game-petal-sync/manifest';
+import { rules as petalSyncRules } from '@playground/game-petal-sync/rules';
 import { manifest as snailShelter } from '@playground/game-snail-shelter/manifest';
 import { rules as snailShelterRules } from '@playground/game-snail-shelter/rules';
 import { manifest as seedScale } from '@playground/game-seed-scale/manifest';
@@ -233,12 +235,14 @@ export const games = [
   sproutSkip,
   seedScale,
   snailShelter,
+  petalSync,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'petal-sync': petalSyncRules,
   'snail-shelter': snailShelterRules,
   'seed-scale': seedScaleRules,
   'sprout-skip': sproutSkipRules,
