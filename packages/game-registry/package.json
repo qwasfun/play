@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-dew-volley": "1.0.0",
     "@playground/game-petal-sync": "1.0.0",
     "@playground/game-snail-shelter": "1.0.0",
     "@playground/game-seed-scale": "1.0.0",
