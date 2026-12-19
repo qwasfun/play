@@ -1,3 +1,4 @@
+import { art as dewVolleyArt } from '@playground/game-dew-volley/art';
 import { art as petalSyncArt } from '@playground/game-petal-sync/art';
 import { art as snailShelterArt } from '@playground/game-snail-shelter/art';
 import { art as seedScaleArt } from '@playground/game-seed-scale/art';
@@ -78,6 +79,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'dew-volley': dewVolleyArt,
   'petal-sync': petalSyncArt,
   'snail-shelter': snailShelterArt,
   'seed-scale': seedScaleArt,

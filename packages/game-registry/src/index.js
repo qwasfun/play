@@ -1,3 +1,5 @@
+import { manifest as dewVolley } from '@playground/game-dew-volley/manifest';
+import { rules as dewVolleyRules } from '@playground/game-dew-volley/rules';
 import { manifest as petalSync } from '@playground/game-petal-sync/manifest';
 import { rules as petalSyncRules } from '@playground/game-petal-sync/rules';
 import { manifest as snailShelter } from '@playground/game-snail-shelter/manifest';
@@ -236,12 +238,14 @@ export const games = [
   seedScale,
   snailShelter,
   petalSync,
+  dewVolley,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'dew-volley': dewVolleyRules,
   'petal-sync': petalSyncRules,
   'snail-shelter': snailShelterRules,
   'seed-scale': seedScaleRules,

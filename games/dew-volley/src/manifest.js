@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'dew-volley',
+  title: '露珠弹叶',
+  english: 'DEW VOLLEY',
+  category: '双叶回弹',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '回弹进度',
+  targetText: '看准露珠落向哪边，在贴近叶面时拍击回弹，完成三段花径接力',
+  icon: '◇',
+  lives: 3,
+  description: '露珠在两片叶子间画出轻盈弧线，等它贴近叶面时拍下对应一侧，把清晨的微光接力送远。',
+  controls: '轻点左 / 右半屏 · ← → 或 A / D 拍叶',
+  limit: 60,
+  cta: '举起叶片，接住第一滴晨露',
+  rules: [
+    '露珠会在左右两片叶子间来回飞行；提示亮起后，在它贴近目标叶面时拍击对应一侧。',
+    '手机或鼠标点画布左、右半边；电脑可按方向键左/右或 A/D。提前拍不会扣分，拍错一侧或错过窗口会掉一片护叶。',
+    '每次成功回弹得 100 分，每四次进入更快的一段，共十二次、满分 1200。三片护叶用完或 60 秒到时结束。',
+  ],
+};
