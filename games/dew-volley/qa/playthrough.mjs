@@ -72,10 +72,10 @@ export async function play({ page, mobile, point, seed }) {
   await page.locator('#pause:enabled').waitFor();
   await resumeIfNeeded(page);
 
-  for (const [index, entry] of course.entries()) {
+  for (const entry of course) {
     await page.clock.runFor((entry.flight + 0.02) * 1000);
     await point(entry.side === 'left' ? 120 : 480, 300);
-    if (index < DEW_VOLLEY.total - 1) await page.clock.runFor((DEW_VOLLEY.rest + 0.03) * 1000);
+    await page.clock.runFor((DEW_VOLLEY.rest + 0.03) * 1000);
   }
   await page.locator('.result-card').waitFor();
   ensure(
