@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'seed-sowing',
+  title: '花籽匀盘',
+  english: 'SEED SOWING',
+  category: '环形播种',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '匀盘进度',
+  targetText: '匀好三圈花籽',
+  icon: '❉',
+  undo: true,
+  description: '拿起一只花盆里的全部花籽，沿圆环顺时针一颗颗播下，让每只花盆最终一样多。',
+  controls: '点花盆播种 / 方向键选择 / 空格或回车播种 / 1–7 直选 / Z 撤销',
+  limit: 150,
+  cta: '捧起第一盆花籽',
+  rules: [
+    '点一只花盆，会拿起其中全部花籽，再从下一盆开始沿顺时针方向一颗颗播下；空花盆不能播种。',
+    '手机或鼠标直接点花盆；电脑也可用方向键选择、空格或回车播种，数字键 1–7 直选花盆，按 Z 或“撤销”退回上一步。',
+    '让一圈所有花盆的花籽数量相同即可得 400 分，共三圈、满分 1200。150 秒到时按已经匀好的圈数结算。',
+  ],
+};
