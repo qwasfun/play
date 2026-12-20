@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'seed-sowing': () => import('@playground/game-seed-sowing'),
   'dew-volley': () => import('@playground/game-dew-volley'),
   'petal-sync': () => import('@playground/game-petal-sync'),
   'snail-shelter': () => import('@playground/game-snail-shelter'),
