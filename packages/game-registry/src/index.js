@@ -1,3 +1,5 @@
+import { manifest as fireflyGlow } from '@playground/game-firefly-glow/manifest';
+import { rules as fireflyGlowRules } from '@playground/game-firefly-glow/rules';
 import { manifest as seedSowing } from '@playground/game-seed-sowing/manifest';
 import { rules as seedSowingRules } from '@playground/game-seed-sowing/rules';
 import { manifest as dewVolley } from '@playground/game-dew-volley/manifest';
@@ -242,12 +244,14 @@ export const games = [
   petalSync,
   dewVolley,
   seedSowing,
+  fireflyGlow,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'firefly-glow': fireflyGlowRules,
   'seed-sowing': seedSowingRules,
   'dew-volley': dewVolleyRules,
   'petal-sync': petalSyncRules,

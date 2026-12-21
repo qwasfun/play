@@ -1,0 +1,21 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'firefly-glow',
+  title: '萤火守光',
+  english: 'FIREFLY GLOW',
+  category: '明暗追随',
+  tag: '动手',
+  duration: '约 1 分钟',
+  extraLabel: '守光进度',
+  targetText: '按住聚拢微光、松开慢慢收暗，追随移动的月光带，点亮三盏花灯',
+  icon: '✦',
+  description: '陪一只小萤火虫调匀亮度，按住变亮、松开变暗，让温柔微光一直停在月光带里。',
+  controls: '按住画布聚光、松开收光 · 空格 / 回车 / ↑ / W',
+  limit: 75,
+  cta: '捧住第一点萤火微光',
+  rules: [
+    '月光带会缓缓明暗起伏；按住画布让萤火变亮，松开后它会慢慢变暗，让亮度标记尽量留在金色月光带内。',
+    '手机或鼠标按住画布控制；电脑也可按住空格、回车、方向键上或 W，松键即收光。切换按住与松开时不用反复点击。',
+    '每盏花灯守满所需时间得 400 分，三盏共 1200 分。离开月光带会缓慢回退少量进度；三盏点亮或 75 秒到时结算。',
+  ],
+};
