@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'honey-cages',
+  title: '蜂房算蜜',
+  english: 'HONEY CAGES',
+  category: '算格推理',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '算蜜进度',
+  targetText: '理好三盘蜂房算格',
+  icon: '✣',
+  undo: true,
+  description: '把 1–4 填进蜂房算格，让每行每列不重复，并满足蜜格角落里的加减乘除目标。',
+  controls: '点格循环数字 / 方向键选择 / 1–4 填数 / 空格或回车循环 / Z 撤销',
+  limit: 150,
+  cta: '打开第一盘蜂房',
+  rules: [
+    '每个粗线蜜格左上角写着目标和运算；格内数字经过加、减、乘或除要刚好得到目标，单格数字直接等于目标。',
+    '每行、每列都要恰好出现 1 到方格边长的数字且不重复。手机或鼠标点格循环数字；键盘可用方向键、数字键、空格或回车，按 Z 撤销。',
+    '三盘蜂房由 3×3 递进到 4×4，每盘完成得 400 分，共 1200 分。150 秒到时按已完成盘数结算。',
+  ],
+};

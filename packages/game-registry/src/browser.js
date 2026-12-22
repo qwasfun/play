@@ -1,3 +1,4 @@
+import { art as honeyCagesArt } from '@playground/game-honey-cages/art';
 import { art as fireflyGlowArt } from '@playground/game-firefly-glow/art';
 import { art as seedSowingArt } from '@playground/game-seed-sowing/art';
 import { art as dewVolleyArt } from '@playground/game-dew-volley/art';
@@ -81,6 +82,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'honey-cages': honeyCagesArt,
   'firefly-glow': fireflyGlowArt,
   'seed-sowing': seedSowingArt,
   'dew-volley': dewVolleyArt,
