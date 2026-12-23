@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-dragonfly-ripples": "1.0.0",
     "@playground/game-honey-cages": "1.0.0",
     "@playground/game-firefly-glow": "1.0.0",
     "@playground/game-seed-sowing": "1.0.0",
