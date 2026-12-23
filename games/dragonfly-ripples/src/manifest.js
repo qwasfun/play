@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'dragonfly-ripples',
+  title: '蜻蜓点水',
+  english: 'DRAGONFLY RIPPLES',
+  category: '涟漪时机',
+  tag: '动手',
+  duration: '约 1–2 分钟',
+  extraLabel: '点水进度',
+  targetText: '等扩散的水纹贴近金色涟漪，再轻点水面借力飞向下一片荷叶',
+  icon: '⌁',
+  lives: 3,
+  description: '陪小蜻蜓掠过清晨荷塘，看准涟漪相合的一瞬轻点水面，借着水光继续飞行。',
+  controls: '轻点画布 · 空格 / 回车点水',
+  limit: 70,
+  cta: '飞到荷塘，点开第一圈涟漪',
+  rules: [
+    '水纹从小蜻蜓脚下向外扩散；等活动水纹贴近金色目标圈时点水，太早或错过都会失去一次机会。',
+    '手机轻触画布、鼠标点击，或按空格、回车点水；长按和键盘重复不会连续触发。',
+    '每次成功点水得 60 分，每七次水纹会加快，共二十次、满分 1200。三次失误或 70 秒到时结束。',
+  ],
+};
