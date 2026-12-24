@@ -1,3 +1,5 @@
+import { manifest as winterMosaic } from '@playground/game-winter-mosaic/manifest';
+import { rules as winterMosaicRules } from '@playground/game-winter-mosaic/rules';
 import { manifest as dragonflyRipples } from '@playground/game-dragonfly-ripples/manifest';
 import { rules as dragonflyRipplesRules } from '@playground/game-dragonfly-ripples/rules';
 import { manifest as honeyCages } from '@playground/game-honey-cages/manifest';
@@ -251,12 +253,14 @@ export const games = [
   fireflyGlow,
   honeyCages,
   dragonflyRipples,
+  winterMosaic,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'winter-mosaic': winterMosaicRules,
   'dragonfly-ripples': dragonflyRipplesRules,
   'honey-cages': honeyCagesRules,
   'firefly-glow': fireflyGlowRules,

@@ -1,0 +1,22 @@
+export const manifest = {
+  leaderboard: { normal: true, daily: false },
+  id: 'winter-mosaic',
+  title: '冬窗拼花',
+  english: 'WINTER MOSAIC',
+  category: '四格旋转',
+  tag: '动脑',
+  duration: '约 1–3 分钟',
+  extraLabel: '复原进度',
+  targetText: '参考小窗，把 1–9 按顺序放回三行三列',
+  icon: '❄',
+  undo: true,
+  description: '拨动冬窗上的四枚小转轴，每次旋转四块相邻拼片，把打乱的窗花拼回原样。',
+  controls: '点转轴 / 方向键选轴、空格或回车转动 / 点「换向」或按 1 / Z 撤销',
+  limit: 150,
+  cta: '推开第一扇冬窗',
+  rules: [
+    '每个圆形转轴带动围着它的四块拼片，转 90°。看右侧目标，把 1–9 从左到右、从上到下排回原位。',
+    '触屏或鼠标点圆轴。键盘用方向键选轴、空格或回车转动。点「换向」或按 1 切换顺逆时针，点「撤销」或按 Z 可退回一步。',
+    '三扇窗逐步变难，每复原一扇得 400 分。150 秒内复原三扇拿满 1200 分，到时按已复原的窗数结算。',
+  ],
+};
