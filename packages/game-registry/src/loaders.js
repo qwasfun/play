@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'winter-mosaic': () => import('@playground/game-winter-mosaic'),
   'dragonfly-ripples': () => import('@playground/game-dragonfly-ripples'),
   'honey-cages': () => import('@playground/game-honey-cages'),
   'firefly-glow': () => import('@playground/game-firefly-glow'),
