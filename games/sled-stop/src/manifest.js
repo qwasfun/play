@@ -1,0 +1,21 @@
+export const manifest = {
+  id: 'sled-stop',
+  title: '雪橇停站',
+  english: 'SNOW SLED STOP',
+  category: '制动反应',
+  tag: '动手',
+  duration: '约 1 分钟',
+  limit: 75,
+  extraLabel: '停站进度',
+  targetText: '在雪橇滑过站牌前刹车，让它停在金色站台里',
+  icon: '◇',
+  description: '沿着雪道送出十二份包裹。雪橇刹车后还会滑一段，看准预计停点再轻轻按下。',
+  controls: '点画布「刹车」 / 空格、回车或 ↓ 刹车',
+  cta: '出发去第一站',
+  leaderboard: { normal: true, daily: false },
+  rules: [
+    '雪橇会自动滑行。沿雪道的虚线末端是预计停点，等它进入金色站台后刹车。',
+    '触摸或点击画布里的「刹车」，也可按空格、回车或下方向键。冰面更滑，后几站速度更快、站台更窄。',
+    '停准一站得 100 分。滑过站台或停在外面会失去一次机会并重试该站。停准 12 站、失误 3 次或 75 秒到时结算。',
+  ],
+};
