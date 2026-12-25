@@ -1,3 +1,4 @@
+import { art as sledStopArt } from '@playground/game-sled-stop/art';
 import { art as winterMosaicArt } from '@playground/game-winter-mosaic/art';
 import { art as dragonflyRipplesArt } from '@playground/game-dragonfly-ripples/art';
 import { art as honeyCagesArt } from '@playground/game-honey-cages/art';
@@ -84,6 +85,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'sled-stop': sledStopArt,
   'winter-mosaic': winterMosaicArt,
   'dragonfly-ripples': dragonflyRipplesArt,
   'honey-cages': honeyCagesArt,
