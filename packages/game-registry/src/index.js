@@ -1,3 +1,5 @@
+import { manifest as iceLanterns } from '@playground/game-ice-lanterns/manifest';
+import { rules as iceLanternsRules } from '@playground/game-ice-lanterns/rules';
 import { manifest as sledStop } from '@playground/game-sled-stop/manifest';
 import { rules as sledStopRules } from '@playground/game-sled-stop/rules';
 import { manifest as winterMosaic } from '@playground/game-winter-mosaic/manifest';
@@ -257,12 +259,14 @@ export const games = [
   dragonflyRipples,
   winterMosaic,
   sledStop,
+  iceLanterns,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'ice-lanterns': iceLanternsRules,
   'sled-stop': sledStopRules,
   'winter-mosaic': winterMosaicRules,
   'dragonfly-ripples': dragonflyRipplesRules,
