@@ -1,0 +1,22 @@
+export const manifest = {
+  id: 'ice-lanterns',
+  title: '冰径点灯',
+  english: 'LANTERNS ON ICE',
+  category: '冰面路线',
+  tag: '动脑',
+  duration: '约 2 分钟',
+  limit: 160,
+  undo: true,
+  extraLabel: '回家进度',
+  targetText: '在冰上滑到灯笼处停下，点亮后回到小屋',
+  icon: '✦',
+  description: '靠岩石挡住滑行，刚好停在灯笼旁。点亮整片冰面，再回到亮着暖灯的小屋。',
+  controls: '点击方向垫 / 方向键或 WASD 滑行 / Z 撤销',
+  cta: '走上第一片冰面',
+  leaderboard: { normal: true, daily: false },
+  rules: [
+    '选一个方向后，会一直滑到岩石前或冰面边缘。只能在灯笼所在格停下时点亮它，路过不算。',
+    '点亮全部灯笼后，滑到小屋格停下。点方向垫或按方向键、WASD；点「撤销」或按 Z 可退回最近一次滑行。',
+    '三片冰面各有一、二、三盏灯。回到小屋每次得 400 分，三片全通 1200 分。160 秒到时按已完成片数结算。',
+  ],
+};
