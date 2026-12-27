@@ -1,3 +1,4 @@
+import { art as frostFrameArt } from '@playground/game-frost-frame/art';
 import { art as iceLanternsArt } from '@playground/game-ice-lanterns/art';
 import { art as sledStopArt } from '@playground/game-sled-stop/art';
 import { art as winterMosaicArt } from '@playground/game-winter-mosaic/art';
@@ -86,6 +87,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'frost-frame': frostFrameArt,
   'ice-lanterns': iceLanternsArt,
   'sled-stop': sledStopArt,
   'winter-mosaic': winterMosaicArt,
