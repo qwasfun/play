@@ -29,6 +29,7 @@ export const campaignLoaders = {
   slide: () => import('@playground/game-slide/campaign'),
 };
 export const loaders = {
+  'frost-frame': () => import('@playground/game-frost-frame'),
   'ice-lanterns': () => import('@playground/game-ice-lanterns'),
   'sled-stop': () => import('@playground/game-sled-stop'),
   'winter-mosaic': () => import('@playground/game-winter-mosaic'),

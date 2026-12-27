@@ -1,0 +1,21 @@
+export const manifest = {
+  id: 'frost-frame',
+  title: '霜窗取景',
+  english: 'FROST WINDOW',
+  category: '双轴反应',
+  tag: '动手',
+  duration: '约 1 分钟',
+  limit: 75,
+  extraLabel: '霜花相册',
+  targetText: '分别锁住两条游标，让交点落在金色取景框中',
+  icon: '⊹',
+  description: '把窗上的霜花拍进相册。先锁横向，再锁纵向，看准两条游标穿过金框的时机。',
+  controls: '点画布下方的按钮 / 空格或回车锁定',
+  cta: '打开霜花相册',
+  leaderboard: { normal: true, daily: false },
+  rules: [
+    '竖线先左右移动。等它进入霜花金框，点按钮或按空格、回车锁住横向位置。',
+    '竖线停住后，横线会开始上下移动。等横线也进入金框，再按一次完成取景。锁早或锁晚都会失去一次机会，重试这张。',
+    '每张照片得 100 分。后几张游标更快、金框更小。拍满 12 张、失误 3 次或 75 秒到时结算。',
+  ],
+};
