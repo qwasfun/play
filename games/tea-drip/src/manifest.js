@@ -1,0 +1,22 @@
+export const manifest = {
+  id: 'tea-drip',
+  title: '茶盘分露',
+  english: 'DEW TEA TRAY',
+  category: '流向推理',
+  tag: '动脑',
+  duration: '约 2 分钟',
+  limit: 160,
+  undo: true,
+  extraLabel: '配齐进度',
+  targetText: '转动导槽，让每只杯子收到指定滴数',
+  icon: '♧',
+  description: '把露水分进一桌小茶杯。翻转导槽，看准每只杯子的实际滴数和目标。',
+  controls: '点导槽翻转 / ← → 选导槽，空格或回车翻转 / Z 撤销',
+  cta: '摆开第一张茶盘',
+  leaderboard: { normal: true, daily: false },
+  rules: [
+    '一根导槽向箭头指着的杯子送一滴露水。点导槽即可翻转。杯中数字为实际滴数 / 目标滴数，配对时杯沿变绿。',
+    '用鼠标或触屏点导槽，或按左右键选择、空格或回车翻转。按 Z 或点「撤销」退回一步。',
+    '配齐一张茶盘得 400 分，共三张。到 160 秒时，按已完成的茶盘数结算。',
+  ],
+};
