@@ -1,3 +1,5 @@
+import { manifest as teaDrip } from '@playground/game-tea-drip/manifest';
+import { rules as teaDripRules } from '@playground/game-tea-drip/rules';
 import { manifest as frostFrame } from '@playground/game-frost-frame/manifest';
 import { rules as frostFrameRules } from '@playground/game-frost-frame/rules';
 import { manifest as iceLanterns } from '@playground/game-ice-lanterns/manifest';
@@ -263,12 +265,14 @@ export const games = [
   sledStop,
   iceLanterns,
   frostFrame,
+  teaDrip,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'tea-drip': teaDripRules,
   'frost-frame': frostFrameRules,
   'ice-lanterns': iceLanternsRules,
   'sled-stop': sledStopRules,
