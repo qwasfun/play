@@ -1,3 +1,5 @@
+import { manifest as pineSeesaw } from '@playground/game-pine-seesaw/manifest';
+import { rules as pineSeesawRules } from '@playground/game-pine-seesaw/rules';
 import { manifest as teaDrip } from '@playground/game-tea-drip/manifest';
 import { rules as teaDripRules } from '@playground/game-tea-drip/rules';
 import { manifest as frostFrame } from '@playground/game-frost-frame/manifest';
@@ -266,12 +268,14 @@ export const games = [
   iceLanterns,
   frostFrame,
   teaDrip,
+  pineSeesaw,
 ];
 export const byId = Object.fromEntries(games.map((game) => [game.id, game]));
 export function leaderboardPolicy(id) {
   return byId[id]?.leaderboard || { normal: false, daily: false, reason: '排行榜：该游戏尚未开放' };
 }
 export const gameRules = {
+  'pine-seesaw': pineSeesawRules,
   'tea-drip': teaDripRules,
   'frost-frame': frostFrameRules,
   'ice-lanterns': iceLanternsRules,
