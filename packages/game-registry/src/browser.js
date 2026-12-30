@@ -1,3 +1,4 @@
+import { art as hearthNumbersArt } from '@playground/game-hearth-numbers/art';
 import { art as pineSeesawArt } from '@playground/game-pine-seesaw/art';
 import { art as teaDripArt } from '@playground/game-tea-drip/art';
 import { art as frostFrameArt } from '@playground/game-frost-frame/art';
@@ -89,6 +90,7 @@ import { art as rainArt } from '@playground/game-rain/art';
 import { art as minesArt } from '@playground/game-mines/art';
 
 export const illustrations = {
+  'hearth-numbers': hearthNumbersArt,
   'pine-seesaw': pineSeesawArt,
   'tea-drip': teaDripArt,
   'frost-frame': frostFrameArt,
