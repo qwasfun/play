@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@playground/game-sdk": "1.0.0",
+    "@playground/game-hearth-numbers": "1.0.0",
     "@playground/game-pine-seesaw": "1.0.0",
     "@playground/game-tea-drip": "1.0.0",
     "@playground/game-frost-frame": "1.0.0",
